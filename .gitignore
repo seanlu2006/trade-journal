@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# 個人交易資料：只留本機，不進版控
+data/
+.DS_Store
+*.log

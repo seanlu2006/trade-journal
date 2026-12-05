@@ -1,0 +1,10 @@
+# 台北時間每天凌晨 4:30（UTC 20:30）
+[Unit]
+Description=Nightly journal backup
+
+[Timer]
+OnCalendar=*-*-* 20:30:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,9 @@
+# 每晚把 journal.db 備份到 Cloud Storage
+[Unit]
+Description=Trade journal: nightly backup
+
+[Service]
+Type=oneshot
+User=@USER@
+EnvironmentFile=/etc/trade-journal/sync.env
+ExecStart=/bin/bash @APP@/deploy/tj-backup.sh

@@ -1,0 +1,10 @@
+# 每小時第 40 分跑一次（GitHub 排程在 :05 開始、約 5 分鐘跑完，常會延遲）
+[Unit]
+Description=Hourly MT5 deal sync
+
+[Timer]
+OnCalendar=*-*-* *:40:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

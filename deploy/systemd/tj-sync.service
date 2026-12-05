@@ -1,0 +1,10 @@
+# 從 GitHub 抓最新的 MT5 成交 artifact，交給本機日誌匯入
+[Unit]
+Description=Trade journal: pull MT5 deals from GitHub
+After=trade-journal.service
+
+[Service]
+Type=oneshot
+User=@USER@
+EnvironmentFile=/etc/trade-journal/sync.env
+ExecStart=/bin/bash @APP@/deploy/tj-sync.sh
